@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "name": "YouTube Music Lite 1.0.0",
+  "version": "1.0.1",
+  "name": "YouTube Music Lite 1.0.1",
   "published_at": "2026-12-26",
   "notes": {
-    "de": "Erste Version: schlanker Client mit Vollbild-Player, Hintergrundbild und eigenem Updater"
+    "de": "Lautstärkeregler in der KDE-Medienanzeige springt nicht mehr auf einen zu niedrigen Wert"
   },
   "files": {
     "YouTubeMusicLite-Linux-Installer.zip": {
-      "sha256": "a9aa42069c8571a57bd736d0d1ea04d82b3ff9ae143680d88808f13e1dc92c5d",
-      "size": 17824,
-      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.0.0/YouTubeMusicLite-Linux-Installer.zip"
+      "sha256": "a9661ae02de461a7f9bc5542fe49947b6f83d2d605f466a73f4934d06e354cf3",
+      "size": 17900,
+      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.0.1/YouTubeMusicLite-Linux-Installer.zip"
     }
   }
 }
