@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "name": "YouTube Music Lite 1.0.1",
+  "version": "1.1.0",
+  "name": "YouTube Music Lite 1.1.0",
   "published_at": "2026-12-26",
   "notes": {
-    "de": "Lautstärkeregler in der KDE-Medienanzeige springt nicht mehr auf einen zu niedrigen Wert"
+    "de": "Neues Aussehen: eine Leiste statt zwei, Farben passend zum Cover, Vollbild mit Zufall, Wiederholen, Mag ich und Als Nächstes. Behoben: durchscheinende Player-Seite, ungefragt öffnende Videos, helle und schwarze Ränder, Fenster bleibt nach dem Vollbild maximiert."
   },
   "files": {
     "YouTubeMusicLite-Linux-Installer.zip": {
-      "sha256": "a9661ae02de461a7f9bc5542fe49947b6f83d2d605f466a73f4934d06e354cf3",
-      "size": 17900,
-      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.0.1/YouTubeMusicLite-Linux-Installer.zip"
+      "sha256": "eab4104d1df194b5f8a2e4038da3b4e87141639a13fcc084e0881575dcea2771",
+      "size": 22312,
+      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.1.0/YouTubeMusicLite-Linux-Installer.zip"
     }
   }
 }
