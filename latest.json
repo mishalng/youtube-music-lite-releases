@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "name": "YouTube Music Lite 1.2.0",
+  "version": "1.2.1",
+  "name": "YouTube Music Lite 1.2.1",
   "published_at": "2026-12-27",
   "notes": {
-    "de": "Neu: Mini-Player für kleine Fenster (Strg+M oder Fenster klein ziehen). Behoben: Knöpfe über dem Suchfeld bei halbem Bildschirm, durchscheinendes Suchfeld, abgeschnittenes Cover, Liste springt nach dem Vollbild nicht mehr an den Anfang, Seitenleiste klappt wieder aus."
+    "de": "Besser unterwegs: Nach fehlendem Internet lädt die App von selbst weiter, nach einem Absturz der Seite kommt die komplette Oberfläche zurück, und Musikvideos verbrauchen im Mini-Player deutlich weniger Daten bei gleicher Tonqualität."
   },
   "files": {
     "YouTubeMusicLite-Linux-Installer.zip": {
-      "sha256": "fa7c604ada80ee4997ad5286904371038c31dd59fded8b43ab069eec4a4023d7",
-      "size": 24457,
-      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.2.0/YouTubeMusicLite-Linux-Installer.zip"
+      "sha256": "c3051eb4f44d803e9cc2798415ab3cfb1af8f754f74b336d3b833bce4774b904",
+      "size": 25287,
+      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.2.1/YouTubeMusicLite-Linux-Installer.zip"
     }
   }
 }
