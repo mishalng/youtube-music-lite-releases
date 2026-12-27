@@ -1,15 +1,15 @@
 {
-  "version": "1.2.1",
-  "name": "YouTube Music Lite 1.2.1",
+  "version": "1.2.2",
+  "name": "YouTube Music Lite 1.2.2",
   "published_at": "2026-12-27",
   "notes": {
-    "de": "Besser unterwegs: Nach fehlendem Internet lädt die App von selbst weiter, nach einem Absturz der Seite kommt die komplette Oberfläche zurück, und Musikvideos verbrauchen im Mini-Player deutlich weniger Daten bei gleicher Tonqualität."
+    "de": "Lange Playlists laden deutlich schneller, „Zurück“ landet wieder an derselben Stelle der Liste, das Mausrad scrollt sanft. Behoben: Zeitregler blieb manchmal stehen, Regler im Lite-Menü ließen die App kurz hängen, die Liste scrollte hinter der Player-Seite mit."
   },
   "files": {
     "YouTubeMusicLite-Linux-Installer.zip": {
-      "sha256": "c3051eb4f44d803e9cc2798415ab3cfb1af8f754f74b336d3b833bce4774b904",
-      "size": 25287,
-      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.2.1/YouTubeMusicLite-Linux-Installer.zip"
+      "sha256": "def8a47ff922de2b2898c4f82538e59273c8f4491572fa2e7c4422932aff115a",
+      "size": 26503,
+      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.2.2/YouTubeMusicLite-Linux-Installer.zip"
     }
   }
 }
