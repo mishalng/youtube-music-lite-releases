@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "name": "YouTube Music Lite 1.1.0",
-  "published_at": "2026-12-26",
+  "version": "1.2.0",
+  "name": "YouTube Music Lite 1.2.0",
+  "published_at": "2026-12-27",
   "notes": {
-    "de": "Neues Aussehen: eine Leiste statt zwei, Farben passend zum Cover, Vollbild mit Zufall, Wiederholen, Mag ich und Als Nächstes. Behoben: durchscheinende Player-Seite, ungefragt öffnende Videos, helle und schwarze Ränder, Fenster bleibt nach dem Vollbild maximiert."
+    "de": "Neu: Mini-Player für kleine Fenster (Strg+M oder Fenster klein ziehen). Behoben: Knöpfe über dem Suchfeld bei halbem Bildschirm, durchscheinendes Suchfeld, abgeschnittenes Cover, Liste springt nach dem Vollbild nicht mehr an den Anfang, Seitenleiste klappt wieder aus."
   },
   "files": {
     "YouTubeMusicLite-Linux-Installer.zip": {
-      "sha256": "eab4104d1df194b5f8a2e4038da3b4e87141639a13fcc084e0881575dcea2771",
-      "size": 22312,
-      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.1.0/YouTubeMusicLite-Linux-Installer.zip"
+      "sha256": "fa7c604ada80ee4997ad5286904371038c31dd59fded8b43ab069eec4a4023d7",
+      "size": 24457,
+      "url": "https://github.com/mishalng/youtube-music-lite-releases/releases/download/v1.2.0/YouTubeMusicLite-Linux-Installer.zip"
     }
   }
 }
